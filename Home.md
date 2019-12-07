@@ -13,6 +13,8 @@
 ## Load financial data from Wharton Business School
 * previously only loaded data up to 2015
 
+## Load and analyze option data
+
 ## Add major ETFs' shares outstanding tracking
 ```
 SPDR ETFs

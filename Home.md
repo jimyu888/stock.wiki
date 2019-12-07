@@ -10,6 +10,9 @@
 
 ## Write a script to retrieve insider tradings from Nasdaq.com and finviz.com, ideally from gurufocus.com
 
+## Load financial data from Wharton Business School
+* previously only loaded data up to 2015
+
 ## Add major ETFs' shares outstanding tracking
 ```
 SPDR ETFs

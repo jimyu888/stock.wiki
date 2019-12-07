@@ -6,6 +6,35 @@
 
 ## Write a script to load daily data from MySQL db to MongoDB
 
+## Write a script to load all split history
+
+## Write a script to retrieve insider tradings from Nasdaq.com and finviz.com, ideally from gurufocus.com
+
+## Write a script to verify a certain stock's financial data comparing to
+```
+Yahoo Finance
+Google Finance
+Morningstar.com
+Nasdaq.com
+Zacks.com
+Bloomberg.com
+Thomsonreuters.com
+Marketwatch.com
+```
+
+## Write a script to get employees data
+
+## Write a script to get social data from
+```
+facebook.com
+twitter.com
+reddit.com
+owler.com
+linkedin.com
+glassdoor.com
+stocktwits.com
+```
+
 ## Add more patterns
 ```
 https://www.investopedia.com/articles/active-trading/092315/5-most-powerful-candlestick-patterns.asp`

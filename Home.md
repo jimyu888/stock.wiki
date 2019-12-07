@@ -76,3 +76,13 @@ stocktwits.com
 ```
 http://www.jos.org.cn/jos/ch/reader/view_abstract.aspx?file_no=5689
 ```
+
+## Stock Data Sources
+* Bloomberg
+* Quandl https://blog.quandl.com/api-for-stock-data
+* Yahoo Finance
+* Whalton Business School
+* Thomson Reuters
+* Dow Jones DNA https://professional.dowjones.com/dna/
+* Quotemedia https://www.quotemedia.com/
+* Interactive Brokers

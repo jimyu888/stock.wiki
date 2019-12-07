@@ -86,3 +86,6 @@ http://www.jos.org.cn/jos/ch/reader/view_abstract.aspx?file_no=5689
 * Dow Jones DNA https://professional.dowjones.com/dna/
 * Quotemedia https://www.quotemedia.com/
 * Interactive Brokers
+
+## MFI
+* https://www.investopedia.com/terms/m/mfi.asp

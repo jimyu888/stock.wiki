@@ -15,6 +15,14 @@
 
 ## Load and analyze option data
 
+## Sector tracking/discovery
+
+## Industry tracking/discovery
+
+## Revenue growth tracking/discovery
+
+## Eps growth tracking/discovery
+
 ## Add major ETFs' shares outstanding tracking
 ```
 SPDR ETFs
@@ -50,10 +58,14 @@ stocktwits.com
 ```
 
 ## Add more patterns
-```
-https://www.investopedia.com/articles/active-trading/092315/5-most-powerful-candlestick-patterns.asp`
-https://optionalpha`.com/13-stock-chart-patterns-that-you-cant-afford-to-forget-10585.html`
-```
+* https://www.magicformulainvesting.com/
+* ROI/ROA/ROE
+* https://www.investopedia.com/articles/active-trading/092315/5-most-powerful-candlestick-patterns.asp
+* https://optionalpha`.com/13-stock-chart-patterns-that-you-cant-afford-to-forget-10585.html
+
+## Specialty: Online auto marketplace - CARG
+
+## Specialty: Natural gas
 
 ## 基于强化学习的金融交易系统研究与发展 Review on Financial Trading System Based on Reinforcement Learning
 ```

@@ -7,6 +7,7 @@
 ## Write a script to load daily data from MySQL db to MongoDB
 
 ## Write a script to load all split history
+* https://www.stocksplithistory.com/
 
 ## Write a script to retrieve insider tradings from Nasdaq.com and finviz.com, ideally from gurufocus.com
 

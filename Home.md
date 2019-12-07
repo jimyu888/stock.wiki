@@ -24,6 +24,10 @@
 
 ## Eps growth tracking/discovery
 
+## Add custom categories support
+
+## Track sector top 20 stocks
+
 ## Add major ETFs' shares outstanding tracking
 ```
 SPDR ETFs

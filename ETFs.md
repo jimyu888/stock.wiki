@@ -65,3 +65,5 @@ UST    	 Barclays Capital U.S. 7-10 Year Treasury Index (200%)          	 Levera
 DGP    	 Deutsche Bank Liquid Commodity Index-Optimum Yield Gold (200%) 	 Leveraged Commodities 	 Gold      	0.75%	128.1
 BIS    	 NASDAQ Biotechnology Index (-200%)                             	 Leveraged Equities    	           	0.95%	110.3
 ```
+
+https://onedrive.live.com/edit.aspx?resid=60455B2059E5A11F!4714

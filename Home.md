@@ -10,6 +10,15 @@
 
 ## Write a script to retrieve insider tradings from Nasdaq.com and finviz.com, ideally from gurufocus.com
 
+## Add major ETFs' shares outstanding tracking
+```
+SPDR ETFs
+Natrual Gas ETFs
+etc
+```
+
+## Add CFTC reports' data
+
 ## Write a script to verify a certain stock's financial data comparing to
 ```
 Yahoo Finance

@@ -1,5 +1,7 @@
 https://www.direxion.com/products/direxion-daily-semiconductor-bull-3x-etf
 
+'NVDA', 'INTC', 'AVGO', 'QCOM', 'TXN', 'TSM', 'LRCX', 'AMD', 'AMAT', 'KLAC', 'MU', 'ADI', 'MCHP', 'NXPI', 'XLNX', 'ASML', 'SWKS', 'MRVL', 'MXIM', 'QRVO', 'TER', 'ON', 'MPWR', 'ENTG', 'MKSI', 'SLAB', 'CREE', 'CRUS', 'CCMP', 'SMTC'
+
 ```
 Stock Ticker	Security Description	Shares	Price	Market Value
 NVDA	NVIDIA CORP	175,217.00	212.17	37,175,790.89

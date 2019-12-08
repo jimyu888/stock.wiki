@@ -1,7 +1,16 @@
+## SOXL components: 60 stocks as of Dec 9, 2019
+```
 https://www.direxion.com/products/direxion-daily-semiconductor-bull-3x-etf
 
 'NVDA', 'INTC', 'AVGO', 'QCOM', 'TXN', 'TSM', 'LRCX', 'AMD', 'AMAT', 'KLAC', 'MU', 'ADI', 'MCHP', 'NXPI', 'XLNX', 'ASML', 'SWKS', 'MRVL', 'MXIM', 'QRVO', 'TER', 'ON', 'MPWR', 'ENTG', 'MKSI', 'SLAB', 'CREE', 'CRUS', 'CCMP', 'SMTC'
 
+Total Assets	2,287,602,520.62	
+Stocks	          417,789,626.27	18%
+Cash	          239,719,676.00	10%
+Index Swap	1,630,093,218.35	71%
+```
+
+## Component details
 ```
 Stock Ticker	Security Description	Shares	Price	Market Value
 NVDA	NVIDIA CORP	175,217.00	212.17	37,175,790.89
@@ -50,9 +59,12 @@ SMTC	SEMTECH CORP	41,718.00	47.41	1,977,850.38
 —	PHILA SEMICONDUCTOR INDEX SWAP	178,659.00	1,724.21	308,045,813.05
 —	PHILA SEMICONDUCTOR INDEX SWAP	223,814.00	1,724.21	385,902,560.75
 —	PHILA SEMICONDUCTOR INDEX SWAP	276,209.00	1,724.21	476,242,596.10
+```
+## Monthly financials
+```
 
-Total Assets	2,287,602,520.62	
-Stocks	417,789,626.27	18%
-Cash	239,719,676.00	10%
-Index Swap	1,630,093,218.35	71%
+```
+## Recent daily financials
+```
+
 ```

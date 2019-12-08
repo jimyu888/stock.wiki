@@ -190,18 +190,3 @@ WPX	WPX ENERGY INC	274,308.00	10.51	2,882,977.08
 | 2019-12-06 |       60 |       1002408.25 | 1040943.976430 | 62399.4131 | 16.6819513953 |    38.047451 | 1.575517 |    65116.456124 | 15.394085 |  2717.043024 |      0.2610172195 |
 +------------+----------+------------------+----------------+------------+---------------+--------------+----------+-----------------+-----------+--------------+-------------------+
 ```
-## Query for checking recent financial data:
-```
-set @startDate = '2019-11-15'; 
-select s.date, count(*), sum(s.marketCap), sum(s.marketCap/d.ps) as revenue, sum(d.eps*d.outstandingShares) as earnings, 
- sum(s.marketCap/d.ps)/sum(d.eps*d.outstandingShares) as pe, 
-avg(forwardPE) as avgForwardPE, avg(peg) as peg, 
-SUM(IF(d.forwardPE>0, d.marketCap/d.forwardPE, d.eps*d.outstandingShares)) AS forwardEarnings, 
-SUM(d.marketCap)/SUM(IF(d.forwardPE>0, d.marketCap/d.forwardPE, d.eps*d.outstandingShares)) AS ForwardPE, 
-SUM(IF(d.forwardPE>0, d.marketCap/d.forwardPE, d.eps*d.outstandingShares)) - SUM(d.outstandingShares*d.eps) AS earningsDiff, 
-(SUM(IF(d.forwardPE>0, d.marketCap/d.forwardPE, d.eps*d.outstandingShares)) - SUM(d.outstandingShares*d.eps))*100/SUM(d.marketCap/d.ps) AS MarginImprovement
-WHERE s.symbol IN ('AR', 'APA', 'BCEI', 'COG', 'CRC', 'CPE', 'CRZO', 'CDEV', 'CHK', 'CVX', 'XEC', 'CNX', 'CXO', 'COP', 'CLR', 'CVI', 'DK', 'DNR', 'DVN', 'FANG', 'EOG', 'EQT', 'XOG', 'XOM', 'GPOR', 'HES', 'HFC', 'JAG', 'KOS', 'LPI', 'MGY', 'MRO', 'MPC', 'MTDR', 'MUR', 'NBL', 'NOG', 'OAS', 'OXY', 'PARR', 'PE', 'PBF', 'PDCE', 'PVAC', 'PSX', 'PXD', 'QEP', 'RRC', 'REGI', 'REX', 'SM', 'SWN', 'SRCI', 'TALO', 'TELL', 'VLO', 'WTI', 'WLL', 'INT', 'WPX')  
-and s.date>=@startDate  
-and s.date<='2019-12-31'  
-group by s.date; 
-```

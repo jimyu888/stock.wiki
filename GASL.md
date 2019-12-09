@@ -2,7 +2,7 @@ https://www.direxion.com/products/direxion-daily-natural-gas-related-bull-3x-etf
 
 # Main stats on Dec 6, 2019
 ```
-Stocks	         27,317,309
+Stocks	         27,317,309 'MUR','XEC','CLR','DVN','CXO','RRC','VET','ERF','NBL','SM','MTDR','COG','ECA','QEP','CNX','EQT','PDCE','AR','MPLX','WES','WTI','GPOR','EQM','DCP','ENBL','TCP','CNXM','HESM','CRK','UNT','SMLP'
 Cash	         18,514,547
 Index Swap	102,884,840
 ```

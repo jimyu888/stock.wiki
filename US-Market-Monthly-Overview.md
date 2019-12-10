@@ -1,4 +1,4 @@
-# US Companies
+# US companies
 ```
 +------------+-------+-----------+---------+----------+---------+---------+--------+-------+------+--------------+---------+---------+
 | date       | count | marketCap | revenue | earnings | equity  | debt    | ltDebt | pe    | ps   | profitMargin | cash    | pfcf    |

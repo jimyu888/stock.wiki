@@ -24,3 +24,5 @@ Number	Holding	Ticker	Shares	Market Value	% of net assets
 20	Bushveld Minerals Ltd	BMN LN	17,004,392	$4,982,461.81	2.86%
 21	Other/Cash		0	$27,036.09	0.02%
 ```
+* LTHM (Livent)
+* TROX (Tronox)

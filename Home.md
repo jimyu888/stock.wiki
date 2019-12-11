@@ -1,10 +1,6 @@
 # TODO:
 
-## Make sector id and industry id
-
 ## Get daily data from IB and load to MongoDB
-
-## Write a script to load daily data from MySQL db to MongoDB
 
 ## Write a script to load all split history
 * https://www.stocksplithistory.com/
